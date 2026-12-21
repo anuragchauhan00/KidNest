@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KidNest — Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+         max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1b1b2b; }
+  h1 { font-size: 1.8rem; } h2 { margin-top: 1.8rem; font-size: 1.2rem; }
+  code { background: #f0f0f5; padding: 1px 5px; border-radius: 4px; }
+  .muted { color: #666; }
+</style>
+</head>
+<body>
+<h1>KidNest — Privacy Policy</h1>
+<p class="muted"><strong>Last updated:</strong> 2 December 2026</p>
+
+<p>KidNest ("the app") is a simple, offline home-screen launcher for young children. This
+policy explains what the app does and does not do with information. In short:
+<strong>KidNest does not collect, transmit, or share any personal data.</strong></p>
+
+<h2>Information we collect</h2>
+<p><strong>None that leaves the device.</strong> KidNest has <strong>no internet permission
+at all</strong>, so it cannot send any information anywhere. It has no accounts, no sign-in,
+no analytics, no advertising, and no third-party SDKs.</p>
+
+<h2>Information stored on the device only</h2>
+<p>To work as a launcher, KidNest saves a few small settings <strong>locally on the
+device</strong>, in the app's private storage. This never leaves the device and is not
+accessible to us or anyone else:</p>
+<ul>
+  <li>The child's first name, if a parent chooses to enter one (used only for the greeting).</li>
+  <li>Which installed apps a parent has chosen to show as tiles.</li>
+  <li>A grown-up PIN for the parental settings.</li>
+  <li>A daily time-limit setting and a local count of how long activities were used today,
+      shown only in the on-device "What they did" screen.</li>
+</ul>
+<p>All of this is removed if the app is uninstalled or its data is cleared.</p>
+
+<h2>Permissions we request, and why</h2>
+<ul>
+  <li><strong>View installed apps (<code>QUERY_ALL_PACKAGES</code>)</strong> — so a parent can
+      pick, from the list of installed apps, which ones appear as tiles on the child's home
+      screen. KidNest only reads the names and icons of installed launchable apps to display
+      this chooser. It does not collect or transmit this list.</li>
+  <li><strong>Vibrate (<code>VIBRATE</code>)</strong> — for gentle touch feedback when a child
+      taps a tile.</li>
+  <li><strong>Receive boot completed (<code>RECEIVE_BOOT_COMPLETED</code>)</strong> — so KidNest
+      re-enters child mode automatically after a reboot when the kid lock is on, instead of
+      the tablet waking up on the normal launcher.</li>
+</ul>
+<p>KidNest does <strong>not</strong> request access to the internet, location, contacts,
+accounts, camera, microphone, photos, files, or any other personal data.</p>
+
+<h2>Optional "KidNest Guard" (accessibility service)</h2>
+<p>KidNest includes an <strong>optional</strong> accessibility service called "KidNest
+Guard". It is <strong>off by default</strong>; a parent enables it explicitly from
+Settings → Accessibility, opened from KidNest's PIN-protected grown-up menu. Only while
+the parent's kid lock is on, the guard watches which app is in the foreground and brings
+the child back to the KidNest home screen if the notification shade, Settings, or a
+non-allowed app is opened. The guard <strong>does not read, store or transmit screen
+content</strong> (it cannot retrieve window content by design) — it only reacts to
+which application is in front, and that information never leaves the device.</p>
+
+<h2>Children's privacy</h2>
+<p>KidNest is intended to be set up by a parent or guardian for a young child. Because the
+app collects no personal information and sends nothing off the device, it does not knowingly
+collect personal information from children or anyone else.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at this page with a new
+"Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy? Contact: <strong>your-contact-email@example.com</strong></p>
+</body>
+</html>

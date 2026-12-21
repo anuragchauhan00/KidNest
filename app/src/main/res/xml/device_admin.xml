@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- KidNest only uses device-owner APIs (lock task, status bar, user restrictions);
+     no legacy device-admin policies are needed. -->
+<device-admin>
+    <uses-policies />
+</device-admin>
